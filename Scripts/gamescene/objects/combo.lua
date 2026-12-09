@@ -1,9 +1,9 @@
-mainmenu = {}
+combo = {}
 
-function mainmenu:Create()
+function combo:Create()
 end
 
-function mainmenu:Tick(deltaTime)
+function combo:Tick(deltaTime)
 
 end
 
